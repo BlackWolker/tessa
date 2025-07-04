@@ -1,0 +1,83 @@
+/* menuPublic.jsx */
+.menu-public {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.menu-public .card {
+  border-radius: 12px;
+}
+
+.menu-public .card-title {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.menu-public ul {
+  margin-bottom: 0;
+}
+
+.menu-public .list-group-item {
+  font-size: 1.05rem;
+}
+
+.menu-public .navbar {
+  border-radius: 12px;
+}
+
+.menu-public .navbar-brand {
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+
+/* OrderForm.jsx */
+
+.order-form-card {
+  border-radius: 12px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  box-shadow: 0 2px 8px rgba(44, 62, 80, 0.08);
+}
+
+.order-form-card label {
+  margin-right: 18px;
+  margin-bottom: 8px;
+}
+
+.order-form-card .form-check {
+  margin-bottom: 8px;
+}
+
+.order-form-card .out-of-stock-list {
+  margin-top: 18px;
+}
+
+/* OrdersList.jsx */
+
+.orders-list .card {
+  border-radius: 12px;
+}
+
+.orders-list .card-title {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.orders-list .list-group-item {
+  font-size: 1.08rem;
+}
+
+.orders-list .btn-link {
+  text-decoration: none;
+}
+
+/* OrderDetails.jsx */
+.order-details .card {
+  border-radius: 12px;
+}
+
+.order-details .card-title {
+  font-weight: bold;
+  color: #2c3e50;
+}
